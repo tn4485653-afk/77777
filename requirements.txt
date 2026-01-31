@@ -1,11 +1,7 @@
-Flask
+flask
 requests
+pyjwt
 pycryptodome
 protobuf
-google
-Werkzeug
 httpx
-flask-cors
-cachetools
-PyJWT
-Pillow
+aiohttp
